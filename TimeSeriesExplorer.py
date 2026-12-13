@@ -7,6 +7,8 @@
 # Date: 2026-01-03
 # Updated : 2026-12-12
 
+import os
+import warnings
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -33,7 +35,7 @@ st.title("Time Series Viewer")
 
 # Upload CSV
 # Allow upload or fallback to the default CSV path
-APP_DIR = Path(__file__).resolve().parent
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_CSV_NAME = "RetailSalesHealthPersonalCare.csv"
 DEFAULT_CSV_CANDIDATES = [
     os.path.join(APP_DIR, DEFAULT_CSV_NAME),
