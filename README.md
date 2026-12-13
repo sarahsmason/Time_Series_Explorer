@@ -1,24 +1,16 @@
 # Time Series Viewer
 Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app runs inside your web browser on your own computer, and your data never leaves it.
 
+<img src="Screenshot.png" alt="Time Series Viewer" width="675" align="center">
 
 ## Features
-<img src="Screenshot.png" alt="Time Series Viewer" width="500" align="left">
 - Upload any CSV, or use the bundled sample data (U.S. retail sales, health & personal care stores).
-
-- Auto-detects the date column and a numeric value column. The sidebar lists only date or time columns for the date and only numeric columns for the value.
-  
-- Date range picker and Auto / Daily / Weekly / Monthly / Quarterly / Yearly granularity. Only granularities at or coarser than how often the data is recorded are offered, so monthly data is never split into mostly-empty weeks.
-  
-- Aggregate each period by Sum or Average.
-  
-- Highlights cards: Total, average per period, Max and Min, with the period each falls in.
-  
+- Auto-detects the date column and a numeric value column. The sidebar lists only date or time columns for the date and only numeric columns for the value.  
+- Date range picker and Auto / Daily / Weekly / Monthly / Quarterly / Yearly granularity. Only granularities at or coarser than how often the data is recorded are offered, so monthly data is never split into mostly-empty weeks.  
+- Aggregate each period by Sum or Average.  
+- Highlights cards: Total, average per period, Max and Min, with the period each falls in.  
 - Chart with currency formatting in USD (toggle off for non-currency data) and a dashed average line.
-  
 - Optional table of the filtered rows and a download of the aggregated data as CSV.
-
-<br clear="right">
 
 ## How to run it
 1. Install [Python 3.10+](https://www.python.org/downloads/) if you don't have it. It's only used for its built-in web server; no packages are installed. On Windows, tick **Add Python to PATH**.
