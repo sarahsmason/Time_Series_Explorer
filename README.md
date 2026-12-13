@@ -13,6 +13,7 @@ Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app
 - Optional table of the filtered rows and a download of the aggregated data as CSV.
 
 <br clear="right">
+
 ## How to run it
 1. Install [Python 3.10+](https://www.python.org/downloads/) if you don't have it. It's only used for its built-in web server; no packages are installed. On Windows, tick **Add Python to PATH**.
 2. On GitHub click **Code → Download ZIP** and unzip it. On Windows, unzip it to a folder that **isn't synced by OneDrive** (for example `C:\Users\<you>\Projects`).
