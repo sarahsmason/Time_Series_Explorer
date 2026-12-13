@@ -33,7 +33,7 @@ st.title("Time Series Viewer")
 
 # Upload CSV
 # Allow upload or fallback to the default CSV path
-APP_DIR = os.path.dirname(os.path.abspath(__file__))
+APP_DIR = Path(__file__).resolve().parent
 DEFAULT_CSV_NAME = "RetailSalesHealthPersonalCare.csv"
 DEFAULT_CSV_CANDIDATES = [
     os.path.join(APP_DIR, DEFAULT_CSV_NAME),
