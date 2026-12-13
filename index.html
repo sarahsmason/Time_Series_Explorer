@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Time Series Viewer</title>
+    <!-- Runs the Streamlit app entirely in the browser with stlite (Python via WebAssembly).
+         Start it with run_in_browser.bat (Windows) or run_in_browser.command (Mac), which serve this
+         folder on http://localhost:8765. Opening this file directly from disk will not load the app files. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css" />
+  </head>
+  <body>
+    <div id="root">
+      <p style="font-family: sans-serif; padding: 2rem; color: #555;">
+        Loading the Time Series Viewer&hellip; the first visit takes 20&ndash;60 seconds while Python loads in your browser.
+      </p>
+    </div>
+    <script type="module">
+      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+      // Always fetch the current files, never a copy the browser saved from an earlier version
+      const fresh = (path) => ({ url: `${path}?v=${Date.now()}` });
+      mount(
+        {
+          requirements: ["plotly"],
+          entrypoint: "TimeSeriesExplorer.py",
+          files: {
+            "TimeSeriesExplorer.py": fresh("./TimeSeriesExplorer.py"),
+            "RetailSalesHealthPersonalCare.csv": fresh("./RetailSalesHealthPersonalCare.csv"),
+          },
+        },
+        document.getElementById("root"),
+      );
+    </script>
+  </body>
+</html>
