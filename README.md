@@ -3,7 +3,7 @@ Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app
 
 
 ## Features
-<img src="screenshot.png" alt="Time Series Viewer" width="450" align="right">
+<img src="Screenshot.png" alt="Time Series Viewer" width="450" align="left">
 - Upload any CSV, or use the bundled sample data (U.S. retail sales, health & personal care stores).
 - Auto-detects the date column and a numeric value column. The sidebar lists only date or time columns for the date and only numeric columns for the value.
 - Date range picker and Auto / Daily / Weekly / Monthly / Quarterly / Yearly granularity. Only granularities at or coarser than how often the data is recorded are offered, so monthly data is never split into mostly-empty weeks.
