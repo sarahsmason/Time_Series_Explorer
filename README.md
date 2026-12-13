@@ -1,7 +1,9 @@
 # Time Series Viewer
 Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app runs inside your web browser on your own computer, and your data never leaves it.
 
-<img src="Screenshot.png" alt="Time Series Viewer" width="675" align="center">
+<p align="center">
+  <img src="screenshot.png" alt="Time Series Viewer" width="750">
+</p>
 
 ## Features
 - Upload any CSV, or use the bundled sample data (U.S. retail sales, health & personal care stores).
