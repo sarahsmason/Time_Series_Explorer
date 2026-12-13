@@ -1,10 +1,9 @@
 # Time Series Viewer
-
 Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app runs inside your web browser on your own computer, and your data never leaves it.
 
-![Time Series Viewer](Screenshot.png)
 
 ## Features
+<img src="screenshot.png" alt="Time Series Viewer" width="450" align="right">
 - Upload any CSV, or use the bundled sample data (U.S. retail sales, health & personal care stores).
 - Auto-detects the date column and a numeric value column. The sidebar lists only date or time columns for the date and only numeric columns for the value.
 - Date range picker and Auto / Daily / Weekly / Monthly / Quarterly / Yearly granularity. Only granularities at or coarser than how often the data is recorded are offered, so monthly data is never split into mostly-empty weeks.
@@ -13,6 +12,7 @@ Load a time-series CSV and see a date-aggregated chart with simple KPIs. The app
 - Chart with currency formatting in USD (toggle off for non-currency data) and a dashed average line.
 - Optional table of the filtered rows and a download of the aggregated data as CSV.
 
+<br clear="right">
 ## How to run it
 1. Install [Python 3.10+](https://www.python.org/downloads/) if you don't have it. It's only used for its built-in web server; no packages are installed. On Windows, tick **Add Python to PATH**.
 2. On GitHub click **Code → Download ZIP** and unzip it. On Windows, unzip it to a folder that **isn't synced by OneDrive** (for example `C:\Users\<you>\Projects`).
