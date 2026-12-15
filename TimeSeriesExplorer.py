@@ -13,7 +13,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-st.set_page_config(layout="wide", page_title="Time Series Viewer")
+st.set_page_config(layout="wide", page_title="Time Series Explorer")
 # Tighter layout: small, even margin above the title and at the top of the sidebar.
 # (Selectors cover both older and newer Streamlit versions.)
 st.markdown(
