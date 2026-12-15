@@ -5,7 +5,7 @@
 # Runs inside the web browser via stlite (see index.html and run_in_browser.bat).
 # Author: Sarah Mason
 # Date: 2026-01-03
-# Updated : 2026-12-12
+# Updated : 2026-12-15
 
 import os
 import warnings
