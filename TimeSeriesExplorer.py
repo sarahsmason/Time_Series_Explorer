@@ -31,7 +31,7 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-st.title("Time Series Viewer")
+st.title("Time Series Explorer")
 
 # Upload CSV
 # Allow upload or fallback to the default CSV path
