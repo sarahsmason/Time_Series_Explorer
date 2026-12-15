@@ -5,7 +5,7 @@
 # Runs inside the web browser via stlite (see index.html and run_in_browser.bat).
 # Author: Sarah Mason
 # Date: 2026-01-03
-# Updated : 2026-12-12
+# Updated : 2026-12-15
 
 import os
 import warnings
@@ -13,7 +13,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-st.set_page_config(layout="wide", page_title="Time Series Viewer")
+st.set_page_config(layout="wide", page_title="Time Series Explorer")
 # Tighter layout: small, even margin above the title and at the top of the sidebar.
 # (Selectors cover both older and newer Streamlit versions.)
 st.markdown(
@@ -31,7 +31,7 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-st.title("Time Series Viewer")
+st.title("Time Series Explorer")
 
 # Upload CSV
 # Allow upload or fallback to the default CSV path

@@ -1,8 +1,8 @@
-# Time Series Viewer
+# Time Series Explorer
 Load a time-series CSV to see a chart by date with key stats. It runs in your web browser on your own computer, and your data never leaves it.
 
 <p align="center">
-  <img src="Screenshot.png" alt="Time Series Viewer" width="850">
+  <img src="Screenshot.png" alt="Time Series Explorer" width="850">
 </p>
 
 ## Features
